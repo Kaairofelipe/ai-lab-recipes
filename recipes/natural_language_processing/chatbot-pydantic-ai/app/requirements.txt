@@ -1,2 +1,2 @@
-streamlit==1.41.1
-pydantic-ai==0.0.55
+streamlit==1.54.0
+pydantic-ai==1.99.0
